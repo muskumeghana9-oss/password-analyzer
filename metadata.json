@@ -1,0 +1,6 @@
+{
+  "name": "Password Strength Analyzer",
+  "description": "An interactive cryptographic playground to evaluate password security, simulate historical policy checks, and learn basic security concepts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
